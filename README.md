@@ -31,7 +31,7 @@ pi 是个很好用的 coding agent，但它默认跑在你自己的电脑上：�
 
 ## 架构
 
-<img src="assets/architecture.png" alt="pi-cloud 架构" width="100%">
+<img src="assets/architecture-v2.png" alt="pi-cloud 架构" width="100%">
 
 整个系统分两块。控制面是一个 serverless 函数，管登录、权限、沙箱的创建和休眠，模型和内部接口的调用也都经它转发。沙箱跑在 Kubernetes 里，每人一个 Pod 加一块独立云盘，里面是工作台服务、pi、终端、Chrome，以及一整套数据和办公工具。
 
