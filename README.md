@@ -272,6 +272,14 @@ pi-cloud 以开源的 pi coding agent 作为单会话 Agent 内核，在其之�
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mascot-happy-dark.svg">
+    <img src="assets/mascot-happy.svg" alt="pi-cloud 吉祥物" width="120">
+  </picture><br>
+  <sub>感谢阅读</sub>
+</p>
+
 ## 许可
 
 Copyright © 2026 chenminghuan-cn. All rights reserved.

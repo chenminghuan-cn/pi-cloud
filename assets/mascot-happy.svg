@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 80 392 340" width="160" height="139" role="img" aria-label="pi-cloud 吉祥物">
+  <style>
+    .ink { fill: #111827; stroke: #111827 }
+    .line { stroke: #111827 }
+    .bob { animation: bob 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100% }
+    @keyframes bob { 0%, 100% { transform: translateY(0) rotate(0) } 25% { transform: translateY(-10px) rotate(-4deg) } 75% { transform: translateY(-10px) rotate(4deg) } }
+    @media (prefers-reduced-motion: reduce) { .bob { animation: none } }
+  </style>
+  <path class="ink bob" stroke-width="14" stroke-linejoin="round"
+    d="M92 142 L128 166 L222 166 L255 106 L288 166 L382 166 L418 142 L396 238 L126 238 Z"/>
+  <g class="line" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M154 340 L182 300 L210 340"/>
+    <path d="M303 340 L331 300 L359 340"/>
+  </g>
+</svg>

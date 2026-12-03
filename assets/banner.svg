@@ -11,19 +11,33 @@
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#334155" stroke-width="0.6" opacity="0.5"/>
     </pattern>
+    <style>
+      .crown { animation: breathe 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+      .eyes { animation: blink 4.5s infinite; transform-box: fill-box; transform-origin: 50% 50%; }
+      @keyframes breathe { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+      @keyframes blink { 0%, 92%, 100% { transform: scaleY(1) } 95% { transform: scaleY(0.12) } }
+      @media (prefers-reduced-motion: reduce) { .crown, .eyes { animation: none } }
+    </style>
   </defs>
   <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
   <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
-  <g transform="translate(96 150)">
-    <circle r="62" fill="none" stroke="url(#accent)" stroke-width="3"/>
-    <text x="0" y="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#e2e8f0">π</text>
+
+  <!-- 吉祥物：皇冠 π（512x512 坐标，缩放到约 240px） -->
+  <g transform="translate(34 22) scale(0.47)" fill="#f8fafc">
+    <path class="crown" stroke="#f8fafc" stroke-width="14" stroke-linejoin="round"
+      d="M92 142 L128 166 L222 166 L255 106 L288 166 L382 166 L418 142 L396 238 L126 238 Z"/>
+    <g class="eyes">
+      <rect x="152" y="262" width="60" height="128" rx="30"/>
+      <rect x="301" y="262" width="60" height="128" rx="30"/>
+    </g>
   </g>
-  <text x="200" y="135" font-family="-apple-system, 'Segoe UI', 'PingFang SC', sans-serif" font-size="54" font-weight="700" fill="#f8fafc">pi-cloud</text>
-  <text x="200" y="185" font-family="-apple-system, 'Segoe UI', 'PingFang SC', sans-serif" font-size="24" fill="#cbd5e1">一人一台云端 AI 工作站 · 多用户 Agent 沙箱平台</text>
-  <rect x="200" y="210" width="320" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="290" y="135" font-family="-apple-system, 'Segoe UI', 'PingFang SC', sans-serif" font-size="54" font-weight="700" fill="#f8fafc">pi-cloud</text>
+  <text x="290" y="185" font-family="-apple-system, 'Segoe UI', 'PingFang SC', sans-serif" font-size="24" fill="#cbd5e1">一人一台云端 AI 工作站 · 多用户 Agent 沙箱平台</text>
+  <rect x="290" y="210" width="320" height="4" rx="2" fill="url(#accent)"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#94a3b8">
-    <text x="820" y="110">对话  ·  终端  ·  文件  ·  浏览器</text>
-    <text x="820" y="145">技能市场  ·  目标模式  ·  微应用</text>
-    <text x="820" y="180">模型网关  ·  休眠唤醒  ·  审计</text>
+    <text x="860" y="110">对话  ·  终端  ·  文件  ·  浏览器</text>
+    <text x="860" y="145">技能市场  ·  目标模式  ·  微应用</text>
+    <text x="860" y="180">模型网关  ·  休眠唤醒  ·  审计</text>
   </g>
 </svg>
