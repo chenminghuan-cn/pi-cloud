@@ -8,7 +8,7 @@
 
 pi 是个很好用的 coding agent，但它默认跑在你自己的电脑上：得会装，得有模型 key，出了问题也是在你自己的机器上。团队里大部分人（运营、分析、策划）其实用不上。pi-cloud 想解决的就是这个：打开网页登录，就有一台环境装好的云端机器。左边和 Agent 对话，右边是终端、文件和一个完整的 Chrome，Agent 和你用的是同一台机器。
 
-这个仓库只放介绍，代码不公开。
+这个仓库只放介绍，代码不公开。代码全部由 coding agent 编写，我负责需求、方案取舍、验收和线上排障。下文里的数字，凡是标了时间或“线上数据”的，都是从生产库查的；其余来自开发时的单次测量。
 
 > **In English.** pi-cloud gives every teammate their own cloud workstation: a Kubernetes sandbox with the pi coding agent, a real terminal, a file browser and a full Chrome, all in one web page. The sandbox is treated as untrusted. It never holds real credentials, and every model or internal-API call goes through a control plane that authenticates, meters and audits it. Risky actions are refused at the API layer, and database writes from the agent wait for human approval. Idle sandboxes are paused with their disks kept and wake up on the next visit. Sandbox state is driven by a single reconciler, Kubernetes-operator style. Skill changes are regression-tested by a local eval harness with a rule-based grader that catches fake completions and fabricated evidence. Built solo, from design to operations.
 
