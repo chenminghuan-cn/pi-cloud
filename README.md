@@ -10,6 +10,8 @@ pi 是个很好用的 coding agent，但它默认跑在你自己的电脑上：�
 
 这个仓库只放介绍，代码不公开。
 
+> **In English.** pi-cloud gives every teammate their own cloud workstation: a Kubernetes sandbox with the pi coding agent, a real terminal, a file browser and a full Chrome, all in one web page. The sandbox is treated as untrusted. It never holds real credentials, and every model or internal-API call goes through a control plane that authenticates, meters and audits it. Risky actions are refused at the API layer, and database writes from the agent wait for human approval. Idle sandboxes are paused with their disks kept and wake up on the next visit. Sandbox state is driven by a single reconciler, Kubernetes-operator style. Skill changes are regression-tested by a local eval harness with a rule-based grader that catches fake completions and fabricated evidence. Built solo, from design to operations.
+
 ## 能做什么
 
 平时大概这么用：让它拉一份数据，算一算，画个图，出一份 Excel 或 PDF；或者让它写个小工具页面，直接发布成内部能访问的应用。做完的东西会在回复里变成一张卡片，点开就能预览或下载。
